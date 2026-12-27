@@ -1,0 +1,28 @@
+{
+  "states": [
+    {
+      "entity_id": "sensor.n_2",
+      "state": "-1.25",
+      "attributes": { "unit_of_measurement": "°C", "device_class": "temperature", "friendly_name": "N 2" }
+    },
+    {
+      "entity_id": "sensor.z_2",
+      "state": "-0.80",
+      "attributes": { "unit_of_measurement": "°C", "device_class": "temperature", "friendly_name": "Z 2" }
+    },
+    {
+      "entity_id": "sensor.buiten_luchtvochtigheid",
+      "state": "87",
+      "attributes": { "unit_of_measurement": "%", "device_class": "humidity", "friendly_name": "Buiten luchtvochtigheid" }
+    }
+  ],
+  "steps": [
+    { "after": 10, "entity_id": "sensor.n_2", "state": "-1.27" },
+    { "after": 10, "entity_id": "sensor.z_2", "state": "-0.85" },
+    { "after": 10, "entity_id": "sensor.n_2", "state": "-1.31" },
+    { "after": 10, "action": "unavailable", "entity_id": "sensor.z_2" },
+    { "after": 30, "entity_id": "sensor.z_2", "state": "-0.90" },
+    { "after": 10, "entity_id": "sensor.n_2", "state": "-127" },
+    { "after": 10, "entity_id": "sensor.n_2", "state": "-1.25" }
+  ]
+}

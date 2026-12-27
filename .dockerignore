@@ -1,0 +1,9 @@
+# Build context is the repo root; send only what the Dockerfile needs.
+*
+!pyproject.toml
+!src/backend/
+!src/frontend/
+!addon/wijv-frost/rootfs/
+src/frontend/node_modules/
+src/frontend/dist/
+**/__pycache__/

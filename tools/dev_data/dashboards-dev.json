@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "default": "ijsvloer",
+  "dashboards": [
+    {
+      "id": "ijsvloer",
+      "name": "IJsvloer",
+      "panels": [
+        {
+          "id": "noord",
+          "type": "line",
+          "title": "Noord – ijsvloer",
+          "width": "full",
+          "sensors": [
+            {
+              "key": "n_1",
+              "color": null
+            },
+            {
+              "key": "n_2",
+              "color": null
+            },
+            {
+              "key": "n_3",
+              "color": null
+            },
+            {
+              "key": "n_4",
+              "color": null
+            },
+            {
+              "key": "n_5",
+              "color": null
+            },
+            {
+              "key": "n_6",
+              "color": null
+            }
+          ],
+          "y_soft_min": -4,
+          "y_soft_max": 2,
+          "reference_lines": [
+            {
+              "value": 0,
+              "label": "0 °C",
+              "color": null
+            }
+          ],
+          "show_band": true
+        },
+        {
+          "id": "zuid",
+          "type": "line",
+          "title": "Zuid – ijsvloer",
+          "width": "full",
+          "sensors": [
+            {
+              "key": "z_1",
+              "color": null
+            },
+            {
+              "key": "z_2",
+              "color": null
+            },
+            {
+              "key": "z_3",
+              "color": null
+            },
+            {
+              "key": "z_4",
+              "color": null
+            },
+            {
+              "key": "z_5",
+              "color": null
+            },
+            {
+              "key": "z_6",
+              "color": null
+            }
+          ],
+          "y_soft_min": -4,
+          "y_soft_max": 2,
+          "reference_lines": [
+            {
+              "value": 0,
+              "label": "0 °C",
+              "color": null
+            }
+          ],
+          "show_band": true
+        },
+        {
+          "id": "stat_n1",
+          "type": "stat",
+          "title": "Noord 1",
+          "width": "third",
+          "sensor": "n_1",
+          "show_range_min_max": false
+        },
+        {
+          "id": "stat_z1",
+          "type": "stat",
+          "title": "Zuid 1",
+          "width": "third",
+          "sensor": "z_1",
+          "show_range_min_max": false
+        },
+        {
+          "id": "stat_lucht",
+          "type": "stat",
+          "title": "Lucht 1",
+          "width": "third",
+          "sensor": "lucht_1",
+          "show_range_min_max": true
+        }
+      ]
+    },
+    {
+      "id": "klimaat",
+      "name": "Klimaat en koeling",
+      "panels": [
+        {
+          "id": "lucht",
+          "type": "line",
+          "title": "Luchttemperatuur",
+          "width": "half",
+          "sensors": [
+            {
+              "key": "lucht_1",
+              "color": null
+            },
+            {
+              "key": "lucht_2",
+              "color": null
+            },
+            {
+              "key": "lucht_3",
+              "color": null
+            },
+            {
+              "key": "lucht_4",
+              "color": null
+            },
+            {
+              "key": "lucht_5",
+              "color": null
+            },
+            {
+              "key": "lucht_6",
+              "color": null
+            },
+            {
+              "key": "lucht_7",
+              "color": null
+            },
+            {
+              "key": "lucht_8",
+              "color": null
+            }
+          ],
+          "y_soft_min": null,
+          "y_soft_max": null,
+          "reference_lines": [],
+          "show_band": true
+        },
+        {
+          "id": "grond",
+          "type": "line",
+          "title": "Grondtemperatuur",
+          "width": "half",
+          "sensors": [
+            {
+              "key": "grond_1",
+              "color": null
+            },
+            {
+              "key": "grond_2",
+              "color": null
+            },
+            {
+              "key": "grond_3",
+              "color": null
+            },
+            {
+              "key": "grond_4",
+              "color": null
+            }
+          ],
+          "y_soft_min": null,
+          "y_soft_max": null,
+          "reference_lines": [],
+          "show_band": true
+        },
+        {
+          "id": "vocht",
+          "type": "line",
+          "title": "Luchtvochtigheid",
+          "width": "half",
+          "sensors": [
+            {
+              "key": "vocht_1",
+              "color": null
+            },
+            {
+              "key": "vocht_2",
+              "color": null
+            },
+            {
+              "key": "vocht_3",
+              "color": null
+            },
+            {
+              "key": "vocht_4",
+              "color": null
+            }
+          ],
+          "y_soft_min": null,
+          "y_soft_max": null,
+          "reference_lines": [],
+          "show_band": true
+        },
+        {
+          "id": "koeling",
+          "type": "line",
+          "title": "Koeling",
+          "width": "half",
+          "sensors": [
+            {
+              "key": "koeling_1",
+              "color": null
+            },
+            {
+              "key": "koeling_2",
+              "color": null
+            }
+          ],
+          "y_soft_min": null,
+          "y_soft_max": null,
+          "reference_lines": [],
+          "show_band": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# InfluxDB export (large, local only)
+export/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+dist/
+*.tsbuildinfo
+.vite/
+
+# Generated data and local runtime folders
+*.db
+*.db-wal
+*.db-shm
+.local/
+generated/
+
+# Secrets
+.env
+.env.*

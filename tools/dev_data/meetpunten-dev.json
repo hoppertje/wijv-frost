@@ -1,0 +1,635 @@
+{
+  "version": 1,
+  "meetpunten": [
+    {
+      "key": "n_1",
+      "name": "Noord 1 – ijsvloer",
+      "group": "Noord",
+      "entities": [
+        {
+          "entity_id": "sensor.n_1",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "n_2",
+      "name": "Noord 2 – ijsvloer",
+      "group": "Noord",
+      "entities": [
+        {
+          "entity_id": "sensor.n_2",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "n_3",
+      "name": "Noord 3 – ijsvloer",
+      "group": "Noord",
+      "entities": [
+        {
+          "entity_id": "sensor.n_3",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "n_4",
+      "name": "Noord 4 – ijsvloer",
+      "group": "Noord",
+      "entities": [
+        {
+          "entity_id": "sensor.n_4",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "n_5",
+      "name": "Noord 5 – ijsvloer",
+      "group": "Noord",
+      "entities": [
+        {
+          "entity_id": "sensor.n_5",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "n_6",
+      "name": "Noord 6 – ijsvloer",
+      "group": "Noord",
+      "entities": [
+        {
+          "entity_id": "sensor.n_6",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "z_1",
+      "name": "Zuid 1 – ijsvloer",
+      "group": "Zuid",
+      "entities": [
+        {
+          "entity_id": "sensor.z_1",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "z_2",
+      "name": "Zuid 2 – ijsvloer",
+      "group": "Zuid",
+      "entities": [
+        {
+          "entity_id": "sensor.z_2",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "z_3",
+      "name": "Zuid 3 – ijsvloer",
+      "group": "Zuid",
+      "entities": [
+        {
+          "entity_id": "sensor.z_3",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "z_4",
+      "name": "Zuid 4 – ijsvloer",
+      "group": "Zuid",
+      "entities": [
+        {
+          "entity_id": "sensor.z_4",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "z_5",
+      "name": "Zuid 5 – ijsvloer",
+      "group": "Zuid",
+      "entities": [
+        {
+          "entity_id": "sensor.z_5",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "z_6",
+      "name": "Zuid 6 – ijsvloer",
+      "group": "Zuid",
+      "entities": [
+        {
+          "entity_id": "sensor.z_6",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "grond_1",
+      "name": "Grond 1",
+      "group": "Grond",
+      "entities": [
+        {
+          "entity_id": "sensor.grond_1",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "grond_2",
+      "name": "Grond 2",
+      "group": "Grond",
+      "entities": [
+        {
+          "entity_id": "sensor.grond_2",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "grond_3",
+      "name": "Grond 3",
+      "group": "Grond",
+      "entities": [
+        {
+          "entity_id": "sensor.grond_3",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "grond_4",
+      "name": "Grond 4",
+      "group": "Grond",
+      "entities": [
+        {
+          "entity_id": "sensor.grond_4",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "lucht_1",
+      "name": "Lucht 1",
+      "group": "Lucht",
+      "entities": [
+        {
+          "entity_id": "sensor.lucht_1",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "lucht_2",
+      "name": "Lucht 2",
+      "group": "Lucht",
+      "entities": [
+        {
+          "entity_id": "sensor.lucht_2",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "lucht_3",
+      "name": "Lucht 3",
+      "group": "Lucht",
+      "entities": [
+        {
+          "entity_id": "sensor.lucht_3",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "lucht_4",
+      "name": "Lucht 4",
+      "group": "Lucht",
+      "entities": [
+        {
+          "entity_id": "sensor.lucht_4",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "lucht_5",
+      "name": "Lucht 5",
+      "group": "Lucht",
+      "entities": [
+        {
+          "entity_id": "sensor.lucht_5",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "lucht_6",
+      "name": "Lucht 6",
+      "group": "Lucht",
+      "entities": [
+        {
+          "entity_id": "sensor.lucht_6",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "lucht_7",
+      "name": "Lucht 7",
+      "group": "Lucht",
+      "entities": [
+        {
+          "entity_id": "sensor.lucht_7",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "lucht_8",
+      "name": "Lucht 8",
+      "group": "Lucht",
+      "entities": [
+        {
+          "entity_id": "sensor.lucht_8",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "°C",
+      "decimals": 2,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": -50,
+      "valid_max": 80
+    },
+    {
+      "key": "vocht_1",
+      "name": "Luchtvochtigheid 1",
+      "group": "Luchtvochtigheid",
+      "entities": [
+        {
+          "entity_id": "sensor.vocht_1",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "%",
+      "decimals": 1,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": 0,
+      "valid_max": 100
+    },
+    {
+      "key": "vocht_2",
+      "name": "Luchtvochtigheid 2",
+      "group": "Luchtvochtigheid",
+      "entities": [
+        {
+          "entity_id": "sensor.vocht_2",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "%",
+      "decimals": 1,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": 0,
+      "valid_max": 100
+    },
+    {
+      "key": "vocht_3",
+      "name": "Luchtvochtigheid 3",
+      "group": "Luchtvochtigheid",
+      "entities": [
+        {
+          "entity_id": "sensor.vocht_3",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "%",
+      "decimals": 1,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": 0,
+      "valid_max": 100
+    },
+    {
+      "key": "vocht_4",
+      "name": "Luchtvochtigheid 4",
+      "group": "Luchtvochtigheid",
+      "entities": [
+        {
+          "entity_id": "sensor.vocht_4",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "%",
+      "decimals": 1,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": 0,
+      "valid_max": 100
+    },
+    {
+      "key": "koeling_1",
+      "name": "Koeling 1",
+      "group": "Koeling",
+      "entities": [
+        {
+          "entity_id": "sensor.koeling_1",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "W",
+      "decimals": 0,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": 0,
+      "valid_max": null
+    },
+    {
+      "key": "koeling_2",
+      "name": "Koeling 2",
+      "group": "Koeling",
+      "entities": [
+        {
+          "entity_id": "sensor.koeling_2",
+          "from": "2025-01-01T00:00:00Z",
+          "to": null,
+          "source": "live"
+        }
+      ],
+      "unit": "W",
+      "decimals": 0,
+      "enabled": true,
+      "detail": "normal",
+      "max_interval": 300,
+      "stale_timeout": null,
+      "valid_min": 0,
+      "valid_max": null
+    }
+  ]
+}

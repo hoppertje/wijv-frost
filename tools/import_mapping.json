@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "mapping": {
+    "sensor.calibrated_north_1": "noord_1",
+    "sensor.n_1": "noord_1",
+    "sensor.shelly1g3_noord_2_n_temp_temperature": "noord_1",
+    "sensor.n_1_air_temp": "noord_1",
+    "sensor.calibrated_north_2": "noord_2",
+    "sensor.n_2": "noord_2",
+    "sensor.shelly1g3_n_temperature": "noord_2",
+    "sensor.calibrated_north_3": "noord_3",
+    "sensor.shelly1g3_n_temperature_2": "noord_3",
+    "sensor.calibrated_north_4": "noord_4",
+    "sensor.calibrated_east_1": "oost_1",
+    "sensor.o_1": "oost_1",
+    "sensor.shelly1g3_o_temperature": "oost_1",
+    "sensor.calibrated_east_2": "oost_2",
+    "sensor.o_2": "oost_2",
+    "sensor.calibrated_east_3": "oost_3",
+    "sensor.calibrated_east_4": "oost_4",
+    "sensor.calibrated_south_1": "zuid_1",
+    "sensor.z_1": "zuid_1",
+    "sensor.calibrated_south_2": "zuid_2",
+    "sensor.z_2": "zuid_2",
+    "sensor.calibrated_south_3": "zuid_3",
+    "sensor.z_3": "zuid_3",
+    "sensor.calibrated_south_4": "zuid_4",
+    "sensor.z_4": "zuid_4",
+    "sensor.calibrated_west_1": "west_1",
+    "sensor.w_1": "west_1",
+    "sensor.shelly1g3_w_temperature": "west_1",
+    "sensor.calibrated_west_2": "west_2",
+    "sensor.w_2": "west_2",
+    "sensor.shelly1g3_w_temperature_2": "west_2",
+    "sensor.calibrated_west_3": "west_3",
+    "sensor.w_4": "west_3",
+    "sensor.shelly1g3_w_temperature_3": "west_3",
+    "sensor.calibrated_west_4": "west_4",
+    "sensor.calibrated_krabbelbaan_1": "krabbelbaan_1",
+    "sensor.calibrated_krabbelbaan_2": "krabbelbaan_2",
+    "sensor.calibrated_krabbelbaan_3": "krabbelbaan_3",
+    "sensor.calibrated_krabbelbaan_4": "krabbelbaan_4",
+    "sensor.calibrated_krabbelbaan_5": "krabbelbaan_5",
+    "sensor.calibrated_krabbelbaan_6": "krabbelbaan_6",
+    "sensor.k_2": "krabbelbaan_2",
+    "sensor.outdoor_temperature": "buiten_temp",
+    "sensor.easyweatherv1_6_6_outdoor_temperature": "buiten_temp",
+    "sensor.dewpoint": "dauwpunt",
+    "sensor.easyweatherv1_6_6_dewpoint": "dauwpunt",
+    "sensor.windchill": "gevoelstemp",
+    "sensor.easyweatherv1_6_6_windchill": "gevoelstemp",
+    "sensor.easyweatherv1_6_6_humidity": "luchtvochtigheid",
+    "sensor.relative_pressure": "luchtdruk",
+    "sensor.easyweatherv1_6_6_relative_pressure": "luchtdruk",
+    "sensor.absolute_pressure": "luchtdruk_abs",
+    "sensor.easyweatherv1_6_6_absolute_pressure": "luchtdruk_abs",
+    "sensor.wind_speed": "wind_snelheid",
+    "sensor.easyweatherv1_6_6_wind_speed": "wind_snelheid",
+    "sensor.wind_gust": "wind_stoten",
+    "sensor.easyweatherv1_6_6_wind_gust": "wind_stoten",
+    "sensor.wind_direction": "wind_richting",
+    "sensor.easyweatherv1_6_6_wind_direction": "wind_richting",
+    "sensor.solar_radiation": "zonnestraling",
+    "sensor.easyweatherv1_6_6_solar_radiation": "zonnestraling",
+    "sensor.uv_index": "uv_index",
+    "sensor.easyweatherv1_6_6_uv_index": "uv_index",
+    "sensor.rain_rate": "regen_intensiteit",
+    "sensor.easyweatherv1_6_6_rain_rate": "regen_intensiteit",
+    "sensor.z_1_air_temp": null,
+    "sensor.shelly1g3_zuid_2_z_temp_temperature": null,
+    "sensor.w_3": null
+  },
+  "meetpunten": [
+    {
+      "key": "noord_1",
+      "name": "Noord 1 – lucht",
+      "group": "IJsbaan noord",
+      "unit": "°C"
+    },
+    {
+      "key": "noord_2",
+      "name": "Noord 2 – ijsvloer",
+      "group": "IJsbaan noord",
+      "unit": "°C"
+    },
+    {
+      "key": "noord_3",
+      "name": "Noord 3 – onder asfalt",
+      "group": "IJsbaan noord",
+      "unit": "°C"
+    },
+    {
+      "key": "noord_4",
+      "name": "Noord 4 – onder isolatie",
+      "group": "IJsbaan noord",
+      "unit": "°C"
+    },
+    {
+      "key": "oost_1",
+      "name": "Oost 1 – lucht",
+      "group": "IJsbaan oost",
+      "unit": "°C"
+    },
+    {
+      "key": "oost_2",
+      "name": "Oost 2 – ijsvloer",
+      "group": "IJsbaan oost",
+      "unit": "°C"
+    },
+    {
+      "key": "oost_3",
+      "name": "Oost 3 – onder asfalt",
+      "group": "IJsbaan oost",
+      "unit": "°C"
+    },
+    {
+      "key": "oost_4",
+      "name": "Oost 4 – onder isolatie",
+      "group": "IJsbaan oost",
+      "unit": "°C"
+    },
+    {
+      "key": "zuid_1",
+      "name": "Zuid 1 – lucht",
+      "group": "IJsbaan zuid",
+      "unit": "°C"
+    },
+    {
+      "key": "zuid_2",
+      "name": "Zuid 2 – ijsvloer",
+      "group": "IJsbaan zuid",
+      "unit": "°C"
+    },
+    {
+      "key": "zuid_3",
+      "name": "Zuid 3 – onder asfalt",
+      "group": "IJsbaan zuid",
+      "unit": "°C"
+    },
+    {
+      "key": "zuid_4",
+      "name": "Zuid 4 – onder isolatie",
+      "group": "IJsbaan zuid",
+      "unit": "°C"
+    },
+    {
+      "key": "west_1",
+      "name": "West 1 – lucht",
+      "group": "IJsbaan west",
+      "unit": "°C"
+    },
+    {
+      "key": "west_2",
+      "name": "West 2 – ijsvloer",
+      "group": "IJsbaan west",
+      "unit": "°C"
+    },
+    {
+      "key": "west_3",
+      "name": "West 3 – onder asfalt",
+      "group": "IJsbaan west",
+      "unit": "°C"
+    },
+    {
+      "key": "west_4",
+      "name": "West 4 – onder isolatie",
+      "group": "IJsbaan west",
+      "unit": "°C"
+    },
+    {
+      "key": "krabbelbaan_1",
+      "name": "Krabbelbaan 1",
+      "group": "Krabbelbaan",
+      "unit": "°C"
+    },
+    {
+      "key": "krabbelbaan_2",
+      "name": "Krabbelbaan 2",
+      "group": "Krabbelbaan",
+      "unit": "°C"
+    },
+    {
+      "key": "krabbelbaan_3",
+      "name": "Krabbelbaan 3",
+      "group": "Krabbelbaan",
+      "unit": "°C"
+    },
+    {
+      "key": "krabbelbaan_4",
+      "name": "Krabbelbaan 4",
+      "group": "Krabbelbaan",
+      "unit": "°C"
+    },
+    {
+      "key": "krabbelbaan_5",
+      "name": "Krabbelbaan 5",
+      "group": "Krabbelbaan",
+      "unit": "°C"
+    },
+    {
+      "key": "krabbelbaan_6",
+      "name": "Krabbelbaan 6",
+      "group": "Krabbelbaan",
+      "unit": "°C"
+    },
+    {
+      "key": "buiten_temp",
+      "name": "Buitentemperatuur",
+      "group": "Weerstation",
+      "unit": "°C"
+    },
+    {
+      "key": "dauwpunt",
+      "name": "Dauwpunt",
+      "group": "Weerstation",
+      "unit": "°C"
+    },
+    {
+      "key": "gevoelstemp",
+      "name": "Gevoelstemperatuur (windchill)",
+      "group": "Weerstation",
+      "unit": "°C"
+    },
+    {
+      "key": "luchtvochtigheid",
+      "name": "Luchtvochtigheid buiten",
+      "group": "Weerstation",
+      "unit": "%"
+    },
+    {
+      "key": "luchtdruk",
+      "name": "Luchtdruk (relatief)",
+      "group": "Weerstation",
+      "unit": "hPa"
+    },
+    {
+      "key": "luchtdruk_abs",
+      "name": "Luchtdruk (absoluut)",
+      "group": "Weerstation",
+      "unit": "hPa"
+    },
+    {
+      "key": "wind_snelheid",
+      "name": "Windsnelheid",
+      "group": "Weerstation",
+      "unit": "km/h"
+    },
+    {
+      "key": "wind_stoten",
+      "name": "Windstoten",
+      "group": "Weerstation",
+      "unit": "km/h"
+    },
+    {
+      "key": "wind_richting",
+      "name": "Windrichting",
+      "group": "Weerstation",
+      "unit": "°"
+    },
+    {
+      "key": "zonnestraling",
+      "name": "Zonnestraling",
+      "group": "Weerstation",
+      "unit": "W/m²"
+    },
+    {
+      "key": "uv_index",
+      "name": "UV-index",
+      "group": "Weerstation",
+      "unit": "UV index"
+    },
+    {
+      "key": "regen_intensiteit",
+      "name": "Regenintensiteit",
+      "group": "Weerstation",
+      "unit": "mm/h"
+    }
+  ]
+}

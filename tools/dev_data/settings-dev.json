@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "seasons": [
+    {
+      "name": "Seizoen 2024/25",
+      "start": "2024-11-01",
+      "end": "2025-03-31"
+    },
+    {
+      "name": "Seizoen 2025/26",
+      "start": "2025-11-01",
+      "end": "2026-03-31"
+    },
+    {
+      "name": "Seizoen 2026/27",
+      "start": "2026-11-01",
+      "end": "2027-03-31"
+    }
+  ],
+  "presets": [
+    {
+      "unit": "°C",
+      "high": {
+        "deadband": 0.05,
+        "min_interval": 30,
+        "bands": [
+          {
+            "from": -20,
+            "to": 3,
+            "deadband": 0.01,
+            "min_interval": 10
+          },
+          {
+            "from": 3,
+            "to": 10,
+            "deadband": 0.05,
+            "min_interval": 30
+          },
+          {
+            "from": 10,
+            "to": 100,
+            "deadband": 0.05,
+            "min_interval": 120
+          }
+        ]
+      },
+      "normal": {
+        "deadband": 0.1,
+        "min_interval": 60,
+        "bands": [
+          {
+            "from": -20,
+            "to": 3,
+            "deadband": 0.02,
+            "min_interval": 10
+          },
+          {
+            "from": 3,
+            "to": 10,
+            "deadband": 0.1,
+            "min_interval": 60
+          },
+          {
+            "from": 10,
+            "to": 100,
+            "deadband": 0.1,
+            "min_interval": 300
+          }
+        ]
+      },
+      "low": {
+        "deadband": 0.2,
+        "min_interval": 120,
+        "bands": [
+          {
+            "from": -20,
+            "to": 3,
+            "deadband": 0.05,
+            "min_interval": 30
+          },
+          {
+            "from": 3,
+            "to": 10,
+            "deadband": 0.2,
+            "min_interval": 120
+          },
+          {
+            "from": 10,
+            "to": 100,
+            "deadband": 0.2,
+            "min_interval": 300
+          }
+        ]
+      }
+    },
+    {
+      "unit": "%",
+      "high": {
+        "deadband": 0.5,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 1,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 2,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": "hPa",
+      "high": {
+        "deadband": 0.25,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 0.5,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 1.0,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": "km/h",
+      "high": {
+        "deadband": 0.5,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 1,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 2,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": "m/s",
+      "high": {
+        "deadband": 0.5,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 1,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 2,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": "°",
+      "high": {
+        "deadband": 5.0,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 10,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 20,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": "W/m²",
+      "high": {
+        "deadband": 2.5,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 5,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 10,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": "W",
+      "high": {
+        "deadband": 2.5,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 5,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 10,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": "lx",
+      "high": {
+        "deadband": 25.0,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 50,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 100,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": "mm",
+      "high": {
+        "deadband": 0.05,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 0.1,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 0.2,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": "mm/h",
+      "high": {
+        "deadband": 0.05,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 0.1,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 0.2,
+        "min_interval": 120,
+        "bands": []
+      }
+    },
+    {
+      "unit": null,
+      "high": {
+        "deadband": 0.05,
+        "min_interval": 30,
+        "bands": []
+      },
+      "normal": {
+        "deadband": 0.1,
+        "min_interval": 60,
+        "bands": []
+      },
+      "low": {
+        "deadband": 0.2,
+        "min_interval": 120,
+        "bands": []
+      }
+    }
+  ]
+}

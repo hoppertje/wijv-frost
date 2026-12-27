@@ -1,0 +1,8 @@
+#!/command/with-contenv bashio
+# shellcheck shell=bash
+# ==============================================================================
+# Start the WIJV FROST backend (reads /data/options.json itself).
+# with-contenv provides SUPERVISOR_TOKEN.
+# ==============================================================================
+bashio::log.info "Starting WIJV FROST"
+exec python3 -m wijv_frost
