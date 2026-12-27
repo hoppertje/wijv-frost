@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "preact/hooks";
 
 import { fetchSeries, type LinePanelConfig, type SeriesResponse } from "../api";
-import { CHART_GROUP, echarts, setHoverTime, subscribeHoverTime } from "../charts";
+import { CHART_GROUP, echarts, subscribeHoverTime, trackHover } from "../charts";
 import { download, exportCsv, exportCsvUrl, exportFileName } from "../export";
 import { formatNumber } from "../format";
 import { buildLineOption, GRID_TOP, pointAt, sensorColor, type LineOptionInput } from "../lineoption";
@@ -28,10 +28,6 @@ const MIN_SELECT_PX = 5;
 
 /** Touch screens keep one-finger panning; with a mouse, dragging selects a range to zoom into. */
 const panOnDrag = (): boolean => window.matchMedia("(pointer: coarse)").matches;
-
-interface AxisPointerEvent {
-  axesInfo?: { axisDim?: string; value?: number }[];
-}
 
 export function LinePanel({ dashboardId, panel, from, to, timeZone, theme, refreshKey, onZoom }: Props) {
   const el = useRef<HTMLDivElement>(null);
@@ -83,13 +79,7 @@ export function LinePanel({ dashboardId, panel, from, to, timeZone, theme, refre
       const dz = zoomWindow(c);
       if (dz !== null) zoomRef.current(dz[0] / 1000, dz[1] / 1000);
     });
-    c.on("updateAxisPointer", (e) => {
-      const x = (e as AxisPointerEvent).axesInfo?.find((a) => a.axisDim === "x")?.value;
-      setHoverTime(x === undefined ? null : x / 1000);
-    });
-    c.getZr().on("globalout", () => {
-      setHoverTime(null);
-    });
+    trackHover(c);
 
     // Mouse drag over the plot area: select a time range and zoom the page to it.
     const sel = selEl.current;

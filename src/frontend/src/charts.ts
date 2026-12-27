@@ -59,4 +59,35 @@ export function subscribeHoverTime(listener: HoverListener): () => void {
   };
 }
 
+interface AxisPointerEvent {
+  axesInfo?: { axisDim?: string; value?: number }[];
+}
+
+/** The chart under the pointer: the only one that sets the hovered time. */
+let hoverSource: echarts.ECharts | null = null;
+
+/**
+ * Let `c` set the hovered time while the pointer is on it. Call before the first setOption,
+ * so that the pointer handler here runs before ECharts' own.
+ *
+ * ECharts repeats the crosshair on every chart in the group, and each one fires its own
+ * event: snapped to its own points, or empty when it has no matching point. Those must not
+ * replace the time of the chart that is really hovered.
+ */
+export function trackHover(c: echarts.ECharts): void {
+  c.getZr().on("mousemove", () => {
+    hoverSource = c;
+  });
+  c.getZr().on("globalout", () => {
+    if (hoverSource !== c) return;
+    hoverSource = null;
+    setHoverTime(null);
+  });
+  c.on("updateAxisPointer", (e) => {
+    if (hoverSource !== c) return;
+    const x = (e as AxisPointerEvent).axesInfo?.find((a) => a.axisDim === "x")?.value;
+    setHoverTime(x === undefined ? null : x / 1000);
+  });
+}
+
 export { echarts };
