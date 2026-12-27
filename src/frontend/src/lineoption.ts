@@ -154,12 +154,6 @@ export function buildLineOption(input: LineOptionInput): EChartsCoreOption {
       type: "plain",
       textStyle: { color: text },
     },
-    // Axis tooltip without the floating box: drives the synced crosshair; values go in the legend.
-    tooltip: {
-      trigger: "axis",
-      showContent: false,
-      axisPointer: { type: "line", animation: false },
-    },
     xAxis: {
       type: "time",
       min: from * 1000,
@@ -171,7 +165,14 @@ export function buildLineOption(input: LineOptionInput): EChartsCoreOption {
       },
       axisLine: { lineStyle: { color: grid } },
       splitLine: { show: false },
+      // The synced crosshair; values go in the legend. It follows the pointer without
+      // snapping to points, so all panels show the same time whatever points they have.
       axisPointer: {
+        show: true,
+        type: "line",
+        snap: false,
+        triggerTooltip: false,
+        animation: false,
         label: {
           show: true,
           formatter: (p: { value: number }) => formatDateTime(p.value / 1000, timeZone),

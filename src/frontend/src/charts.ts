@@ -5,7 +5,6 @@ import {
   GridComponent,
   LegendComponent,
   MarkLineComponent,
-  TooltipComponent,
 } from "echarts/components";
 import * as echarts from "echarts/core";
 import { CanvasRenderer } from "echarts/renderers";
@@ -13,7 +12,6 @@ import { CanvasRenderer } from "echarts/renderers";
 echarts.use([
   LineChart,
   GridComponent,
-  TooltipComponent,
   LegendComponent,
   DataZoomInsideComponent,
   MarkLineComponent,
@@ -65,29 +63,65 @@ interface AxisPointerEvent {
 
 /** The chart under the pointer: the only one that sets the hovered time. */
 let hoverSource: echarts.ECharts | null = null;
+const hoverCharts = new Set<echarts.ECharts>();
 
 /**
- * Let `c` set the hovered time while the pointer is on it. Call before the first setOption,
- * so that the pointer handler here runs before ECharts' own.
- *
- * ECharts repeats the crosshair on every chart in the group, and each one fires its own
- * event: snapped to its own points, or empty when it has no matching point. Those must not
- * replace the time of the chart that is really hovered.
+ * Draw the crosshair of `c` at the hovered time, if there is one. Also needed after a
+ * setOption with `notMerge`, which drops the crosshair.
  */
-export function trackHover(c: echarts.ECharts): void {
-  c.getZr().on("mousemove", () => {
-    hoverSource = c;
-  });
-  c.getZr().on("globalout", () => {
+export function drawCrosshair(c: echarts.ECharts): void {
+  if (hoverTs === null || c.isDisposed()) return;
+  const value = hoverTs * 1000;
+  // Out of the group meanwhile: ECharts would pass this on to the other charts and hide
+  // their crosshair (it ignores `escapeConnect` for this action).
+  const { group } = c;
+  c.group = "";
+  try {
+    c.dispatchAction({
+      type: "updateAxisPointer",
+      // ECharts needs a point inside the plot area; the exact time is in axesInfo.
+      x: c.convertToPixel({ xAxisIndex: 0 }, value),
+      y: c.getHeight() / 2,
+      axesInfo: [{ axisDim: "x", axisIndex: 0, value }],
+    });
+  } finally {
+    c.group = group;
+  }
+}
+
+/**
+ * Let `c` set the hovered time while the pointer is on it, and show the crosshair of the
+ * other charts at that time. Returns the cleanup. Call before the first setOption, so
+ * that the pointer handler here runs before ECharts' own.
+ *
+ * ECharts' own group sync finds the crosshair position from a data point, not from the
+ * time, so it hides the crosshair of the other charts. Their events must not replace the
+ * hovered time, and their crosshair is drawn once that sync is done (the microtask).
+ */
+export function trackHover(c: echarts.ECharts): () => void {
+  hoverCharts.add(c);
+  const leave = (): void => {
     if (hoverSource !== c) return;
     hoverSource = null;
     setHoverTime(null);
+  };
+  c.getZr().on("mousemove", () => {
+    hoverSource = c;
   });
+  c.getZr().on("globalout", leave);
   c.on("updateAxisPointer", (e) => {
     if (hoverSource !== c) return;
     const x = (e as AxisPointerEvent).axesInfo?.find((a) => a.axisDim === "x")?.value;
     setHoverTime(x === undefined ? null : x / 1000);
+    queueMicrotask(() => {
+      if (hoverSource !== c) return;
+      for (const other of hoverCharts) if (other !== c) drawCrosshair(other);
+    });
   });
+  return () => {
+    hoverCharts.delete(c);
+    leave();
+  };
 }
 
 export { echarts };

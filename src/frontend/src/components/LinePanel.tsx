@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "preact/hooks";
 
 import { fetchSeries, type LinePanelConfig, type SeriesResponse } from "../api";
-import { CHART_GROUP, echarts, subscribeHoverTime, trackHover } from "../charts";
+import { CHART_GROUP, drawCrosshair, echarts, subscribeHoverTime, trackHover } from "../charts";
 import { download, exportCsv, exportCsvUrl, exportFileName } from "../export";
 import { formatNumber } from "../format";
 import { buildLineOption, GRID_TOP, pointAt, sensorColor, type LineOptionInput } from "../lineoption";
@@ -79,7 +79,7 @@ export function LinePanel({ dashboardId, panel, from, to, timeZone, theme, refre
       const dz = zoomWindow(c);
       if (dz !== null) zoomRef.current(dz[0] / 1000, dz[1] / 1000);
     });
-    trackHover(c);
+    const untrackHover = trackHover(c);
 
     // Mouse drag over the plot area: select a time range and zoom the page to it.
     const sel = selEl.current;
@@ -125,6 +125,7 @@ export function LinePanel({ dashboardId, panel, from, to, timeZone, theme, refre
     return () => {
       node.removeEventListener("pointerdown", onPointerDown);
       ro.disconnect();
+      untrackHover();
       c.dispose();
       chart.current = null;
     };
@@ -148,6 +149,7 @@ export function LinePanel({ dashboardId, panel, from, to, timeZone, theme, refre
     const c = chart.current;
     if (c === null) return;
     c.setOption(buildLineOption(optionInput(false)), { notMerge: true });
+    drawCrosshair(c);
   }, [load, panel, from, to, timeZone, theme]);
 
   const empty = data !== null && data.series.every((s) => s.points.every((p) => p[1] === null));
