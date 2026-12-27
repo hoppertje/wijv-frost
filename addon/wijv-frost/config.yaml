@@ -1,5 +1,5 @@
 name: WIJV FROST
-version: "1.0.0"
+version: "1.0.1"
 slug: wijv_frost
 description: Long-term sensor storage and linked graphs for the Winterswijk ice rink
 url: "https://github.com/hoppertje/wijv-frost"

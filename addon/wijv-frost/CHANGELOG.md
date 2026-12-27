@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Fixed: the values in the legend sometimes disappeared, or belonged to a slightly different time, while pointing at a graph.
+- Fixed: the crosshair was sometimes missing or at a different time on the other graphs. It now shows at the same time on every graph and stays visible when the graphs refresh.
+- Changed: the crosshair follows the pointer exactly and no longer jumps to the nearest measurement. The legend shows the last measurement at or before that time.
+
 ## 1.0.0
 
 First release installed on Home Assistant.
