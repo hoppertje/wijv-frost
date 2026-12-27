@@ -577,7 +577,7 @@ Request: `?sensors=a,b&from=&to=&bucket=<seconds|raw>` (the frontend passes the 
 ### 6.2 Dashboard view
 - Panels in array order; widths full/half/third on desktop, all full width below ~800 px.
 - **Time picker:** presets Laatste 6 uur, 24 uur, 7 dagen, 30 dagen, Dit seizoen, Dit jaar, each configured season, Aangepast (from/to date-time).
-- **Shared timeline:** all line panels are in one ECharts group (synced crosshair). Zooming or panning in any panel sets the page range; all panels refetch at the matching resolution (debounced ~300 ms). A "zoom out" button returns to the previous range.
+- **Shared timeline:** all line panels are in one ECharts group, with a crosshair synced by time: it follows the pointer without snapping to points and shows at the same time in every panel, also where a panel has no data. Zooming or panning in any panel sets the page range; all panels refetch at the matching resolution (debounced ~300 ms). A "zoom out" button returns to the previous range.
   - Mouse: drag over the plot area to select a time span and zoom to it (as in Grafana); the mouse wheel zooms. Touch screens (coarse pointer): pinch zooms, one finger pans.
 - **Hover values:** hovering a line panel shows no floating tooltip. Instead every line panel shows, in its legend, each series' value at the hovered time (bucketed: mean with min–max); the hovered time is shown as a label on the x-axis. The value is the last point at or before that time (raw data holds until the next sample; a bucket starts at its timestamp).
 - **Auto-refresh:** every 60 s while the range ends at "now" and the page is visible.

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "wijv-frost"
-version = "1.0.0"
+version = "1.0.1"
 description = "Home Assistant add-on: long-term sensor storage and linked graphs for the Winterswijk ice rink"
 license = "MIT"
 requires-python = ">=3.14"
